@@ -1,0 +1,72 @@
+.customer-assurance-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.customer-assurance-section div{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+.customer-assurance-section img{
+  max-width: 100%;
+  display: block;
+  width: 150px;
+  height: 150px;
+}
+.customer-assurance-section h3{
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  line-height: 50px;
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.customer-assurance-section p{
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  padding-right: 40px;
+}
+.customer-assurance-section .contact-support-btn{
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  width: 250px;
+  margin-top: 30px;
+  height: 65px;
+  font-size: 16px;
+  border-radius: 40px;
+  border: 2px solid #da1a1a;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 16px 35px;
+  background-color: #da1a1a;
+  transition: 0.2s;
+}
+.contact-support-btn:hover{
+  background-color: #d4e300;
+  color: black;
+  border: #d4e300;
+}
+.customer-assurance-section .get-expressvpn-btn{
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  width: 250px;
+  margin-top: 30px;
+  height: 65px;
+  font-size: 16px;
+  border-radius: 40px;
+  border: 2px solid #da1a1a;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 16px 35px;
+  background-color: #da1a1a;
+  transition: 0.2s;
+}
+.get-expressvpn-btn:hover{
+  background-color: #d4e300;
+  color: black;
+  border: #d4e300;
+}

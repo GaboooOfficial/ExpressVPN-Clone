@@ -1,0 +1,22 @@
+.col-img-section{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 20px; 
+}
+.col-img-section .hr{
+  font-weight: 700;
+}
+.col-img-section .col-left{
+  max-width: 100%;
+  margin-left: 160px;
+  display: block;
+}
+.col-img-section .col-right{
+  max-width: 100%;
+  width: 400px;
+  height: 400px;
+  display: block;
+  margin-right: 100px;
+}

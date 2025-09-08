@@ -1,0 +1,51 @@
+.servers-globe-section {
+  width: 100%;
+  height: 100%;
+  background-image: url(/ExpressVpn/Images/Flag-img/banner-bg.jpg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.servers-globe-section h3 {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 45px;
+  font-weight: 700;
+  margin: 50px 0 50px 0;
+  text-align: center;
+}
+.servers-globe-section .servers-globe {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.servers-globe .servers-globe-flag-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+}
+.servers-globe-flag-list li {
+  text-align: center;
+}
+.servers-globe-section .see-all-countries-btn {
+  width: 260px;
+  margin-top: 50px;
+  height: 65px;
+  font-size: 16px;
+  border-radius: 40px;
+  border: 2px solid #da1a1a;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 16px 35px;
+  background-color: #da1a1a;
+  transition: 0.2s;
+  margin-bottom: 60px;
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+}
+.see-all-countries-btn:hover {
+  background-color: #d4e300;
+  color: black;
+  border: #d4e300;
+}

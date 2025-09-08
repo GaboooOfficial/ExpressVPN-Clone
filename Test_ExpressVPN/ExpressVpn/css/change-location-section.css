@@ -1,0 +1,33 @@
+.change-location-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-top: -10px;
+}
+.change-location-section img {
+  width: 500px;
+  height: 450px;
+  margin-left: 40px;
+  margin-right: 80px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+.change-location-section div h3 {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  line-height: 50px;
+  font-size: 45px;
+  font-weight: 700;
+  padding-right: 50px;
+  margin-bottom: 30px;
+}
+.change-location-section div p {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  padding-right: 40px;
+}

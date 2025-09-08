@@ -1,0 +1,56 @@
+.types-of-vpn-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+.types-of-vpn-section h2 {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 45px;
+  font-weight: 700;
+  margin: 50px 0 50px 0;
+  text-align: center;
+}
+.types-of-vpn-section .types-of-vpn-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 15px;
+  margin-bottom: 50px;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+.types-of-vpn-cards .type-of-vpn-card {
+  border-radius: 20px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  text-align: center;
+  flex: 1 1 350px;
+  max-width: 350px;
+}
+.type-of-vpn-card li {
+  list-style: none;
+}
+.type-of-vpn-card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.type-of-vpn-card h5 {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 30px;
+  margin: 15px 0px;
+}
+.type-of-vpn-card p {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}

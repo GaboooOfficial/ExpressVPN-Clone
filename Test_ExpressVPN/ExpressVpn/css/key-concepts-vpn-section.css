@@ -1,0 +1,27 @@
+.key-concepts-vpn-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.key-concepts-vpn-section .key-concepts-vpn{
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  margin-bottom: 50px;
+}
+.key-concepts-vpn h3{
+  font-size: 40px;
+  line-height: 50px;
+  margin-top: 30px;
+  margin-left: 180px;
+  margin-right: 180px;
+
+}
+.key-concepts-vpn p{
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  margin-left: 180px;
+  margin-right: 180px;
+  margin-top: 30px;
+}

@@ -1,0 +1,25 @@
+.logo-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+.logo-section p {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  line-height: 20px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 25px;
+}
+.logo-section .logo-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-self: center;
+  gap: 65px;
+}
+.logo-section .logo-list li {
+  list-style: none;
+}

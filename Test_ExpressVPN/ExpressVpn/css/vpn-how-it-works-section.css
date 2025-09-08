@@ -1,0 +1,37 @@
+.vpn-how-it-works-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.vpn-how-it-works-section .vpn-how-it-works {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+}
+.vpn-how-it-works h2{
+  line-height: 50px;
+  font-size: 50px;
+  font-weight: 700;
+  text-align: center;
+  margin-left: 180px;
+  margin-right: 180px;
+}
+.vpn-how-it-works h3{
+  font-size: 40px;
+  line-height: 50px;
+  margin-left: 180px;
+  margin-right: 180px;
+  margin-top: 30px;
+}
+.vpn-how-it-works p{
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  margin-left: 180px;
+  margin-right: 180px;
+  margin-top: 30px;
+}

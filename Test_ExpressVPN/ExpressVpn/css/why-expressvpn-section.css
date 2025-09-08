@@ -1,0 +1,57 @@
+.why-expressvpn-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 100px;
+  padding: 20px;
+}
+.why-expressvpn-section h3 {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  line-height: 50px;
+  margin-bottom: 30px;
+  font-size: 45px;
+  font-weight: 700;
+  text-align: center;
+}
+.why-expressvpn-section .why-expressvpn-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 15px;
+  margin-bottom: 50px;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+.why-expressvpn-cards .why-expressvpn-card {
+  border-radius: 20px;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  text-align: center;
+  flex: 1 1 350px;
+  max-width: 350px;
+}
+.why-expressvpn-card li {
+  list-style: none;
+}
+.why-expressvpn-card img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.why-expressvpn-card h4 {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 33px;
+  margin: 15px 0;
+}
+.why-expressvpn-card p {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}

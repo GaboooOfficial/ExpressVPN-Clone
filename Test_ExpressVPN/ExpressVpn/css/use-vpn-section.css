@@ -1,0 +1,26 @@
+.use-vpn-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+  padding: 20px;
+}
+.use-vpn-section .use-vpns h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  line-height: 50px;
+  font-size: 50px;
+  font-weight: 700;
+}
+.use-vpn-section p {
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+  font-weight: 400;
+  margin-top: 35px;
+  margin-left: 180px;
+  margin-right: 180px;
+}

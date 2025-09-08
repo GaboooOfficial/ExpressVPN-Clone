@@ -1,0 +1,49 @@
+.useful-vpn-section{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+.useful-vpn-section .useful-vpn-cards{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 15px;
+  margin-bottom: 50px;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+.useful-vpn-cards .useful-vpn-card{
+  border-radius: 20px;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.6);
+  padding: 20px;
+  text-align: center;
+  flex: 1 1 350px;
+  max-width: 350px;
+}
+.useful-vpn-card li{
+  list-style: none;
+}
+.useful-vpn-card img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.useful-vpn-card h5{
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 30px;
+  margin: 15px 0px;
+}
+.useful-vpn-card p{
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}

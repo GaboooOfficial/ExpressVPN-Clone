@@ -1,0 +1,26 @@
+.vpn-btn-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  margin-bottom: 25px;
+}
+.vpn-btn-section button{
+  width: 325px;
+  height: 65px;
+  font-size: 20px;
+  border-radius: 40px;
+  border: 2px solid #da1a1a;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 16px 35px;
+  background-color: #da1a1a;
+  transition: 0.2s;
+  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
+}
+button:hover{
+  background-color: #d4e300;
+  color: black;
+  border: #d4e300;
+}
