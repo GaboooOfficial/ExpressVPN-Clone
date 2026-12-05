@@ -1,7 +1,7 @@
 .hero-section {
   width: 100%;
   height: 725px;
-  background-image: url(/ExpressVpn/Images/cover.png);
+  background-image: url(../Images/cover.png);
   background-size: cover;
   background-position: center;
   margin-bottom: 60px;
