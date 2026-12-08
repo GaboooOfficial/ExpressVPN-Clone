@@ -1,5 +1,6 @@
 .encryption-connection-section {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   padding: 20px;
@@ -25,8 +26,8 @@
   width: 100%;
   max-width: 500px;
   height: auto;
-  margin-left: 80px;
-  margin-right: 40px;
+  margin-left: clamp(0px, 6vw, 80px);
+  margin-right: clamp(0px, 3vw, 40px);
   background-color: #f9f9f9;
   border-radius: 12px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);

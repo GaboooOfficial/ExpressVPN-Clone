@@ -15,35 +15,47 @@
   text-align: center;
 }
 .what-is-vpn-section .what-is-vpn-video {
+  width: 100%;
   max-width: 800px;
+  aspect-ratio: 16 / 9;
+  height: auto;
   border-radius: 40px;
 }
+/* Text left, image right on wide screens; stacks below 900px */
+.what-is-vpn-section .what-is-vpn-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 50px;
+}
+.what-is-vpn-section .what-is-vpn-text {
+  flex: 1 1 320px;
+  max-width: 600px;
+}
 .what-is-vpn-section .what-is-vpn-section-img {
+  flex: 0 1 500px;
   width: 100%;
   max-width: 500px;
   height: auto;
-  margin-left: 700px;
-  margin-top: 50px;
 }
 .what-is-vpn-section p {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  line-height: 50px;
-  display: flex;
   font-size: 16px;
   line-height: 30px;
   letter-spacing: 0.5px;
   font-weight: 500;
-  margin-top: -350px;
-  margin-bottom: 325px;
-  margin-right: 560px;
-  max-width: 600px;
-  padding-right: 85px;
+  margin-bottom: 20px;
 }
 .what-is-vpn-section .vpn-risk-free-btn {
-  width: 325px;
-  margin-top: 30px;
+  width: 100%;
+  max-width: 325px;
+  margin-top: 20px;
+  margin-bottom: 20px;
   height: 65px;
-  font-size: 20px;
   border-radius: 40px;
   border: 2px solid #da1a1a;
   color: white;
@@ -52,9 +64,6 @@
   padding: 16px 35px;
   background-color: #da1a1a;
   transition: 0.2s;
-  margin-top: -300px;
-  margin-bottom: 60px;
-  margin-right: 825px;
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
 }
 

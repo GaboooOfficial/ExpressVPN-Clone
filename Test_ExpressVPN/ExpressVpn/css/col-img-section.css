@@ -1,16 +1,17 @@
 .col-img-section{
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center; 
-  padding: 20px; 
+  align-items: center;
+  padding: 20px;
 }
 .col-img-section .hr{
   font-weight: 700;
 }
 .col-img-section .col-left{
   max-width: 100%;
-  margin-left: 160px;
+  margin-left: clamp(0px, 11vw, 160px);
   display: block;
 }
 .col-img-section .col-right{
@@ -18,5 +19,5 @@
   max-width: 400px;
   height: auto;
   display: block;
-  margin-right: 100px;
+  margin-right: clamp(0px, 7vw, 100px);
 }

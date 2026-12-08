@@ -12,8 +12,7 @@
   font-size: 40px;
   line-height: 50px;
   margin-top: 30px;
-  margin-left: 180px;
-  margin-right: 180px;
+  margin-inline: clamp(20px, 14vw, 180px);
 
 }
 .key-concepts-vpn p{
@@ -21,7 +20,6 @@
   line-height: 25px;
   letter-spacing: 0.5px;
   font-weight: 400;
-  margin-left: 180px;
-  margin-right: 180px;
+  margin-inline: clamp(20px, 14vw, 180px);
   margin-top: 30px;
 }
