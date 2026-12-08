@@ -6,8 +6,9 @@
   margin-top: -10px;
 }
 .change-location-section img {
-  width: 500px;
-  height: 450px;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
   margin-left: 40px;
   margin-right: 80px;
   background-color: #f9f9f9;

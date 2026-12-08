@@ -5,8 +5,9 @@
   padding: 20px;
 }
 .guarantee-section .img-30-days-risk-free {
-  width: 500px;
-  height: 300px;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
   margin-left: 40px;
   margin-right: 100px;
   background-color: #f9f9f9;

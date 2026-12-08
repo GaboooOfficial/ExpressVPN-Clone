@@ -22,8 +22,9 @@
   padding-left: 50px;
 }
 .encryption-connection-section img {
-  width: 500px;
-  height: 450px;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
   margin-left: 80px;
   margin-right: 40px;
   background-color: #f9f9f9;

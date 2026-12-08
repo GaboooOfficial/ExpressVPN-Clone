@@ -14,9 +14,9 @@
   display: block;
 }
 .col-img-section .col-right{
-  max-width: 100%;
-  width: 400px;
-  height: 400px;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
   display: block;
   margin-right: 100px;
 }

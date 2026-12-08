@@ -26,8 +26,9 @@
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   padding: 30px;
   margin: 15px;
-  width: 350px;
-  height: 440px;
+  width: 100%;
+  max-width: 350px;
+  min-height: 440px;
   color: white;
 }
 .about-reviews-card h5 {
@@ -65,8 +66,9 @@
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   padding: 30px;
   margin: 15px;
-  width: 350px;
-  height: 440px;
+  width: 100%;
+  max-width: 350px;
+  min-height: 440px;
 }
 .about-reviews-card-socmed h5 {
   font-weight: 500;
@@ -97,8 +99,9 @@
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   padding: 30px;
   margin: 15px;
-  width: 350px;
-  height: 440px;
+  width: 100%;
+  max-width: 350px;
+  min-height: 440px;
 }
 .about-reviews-card-tech p {
   font-size: 22px;

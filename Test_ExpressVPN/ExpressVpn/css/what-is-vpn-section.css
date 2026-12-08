@@ -19,8 +19,9 @@
   border-radius: 40px;
 }
 .what-is-vpn-section .what-is-vpn-section-img {
-  height: 500px;
-  width: 500px;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
   margin-left: 700px;
   margin-top: 50px;
 }
