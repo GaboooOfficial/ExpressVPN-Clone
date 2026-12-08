@@ -10,8 +10,8 @@
   justify-content: center;
   align-items: center;
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  line-height: 50px;
-  font-size: 50px;
+  line-height: 1.2;
+  font-size: clamp(1.75rem, 4.5vw, 50px);
   font-weight: 700;
 }
 .use-vpn-section p {

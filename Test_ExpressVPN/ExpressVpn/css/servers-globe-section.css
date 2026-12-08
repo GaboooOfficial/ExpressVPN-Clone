@@ -8,7 +8,7 @@
 }
 .servers-globe-section h3 {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  font-size: 45px;
+  font-size: clamp(1.625rem, 4vw, 45px);
   font-weight: 700;
   margin: 50px 0 50px 0;
   text-align: center;

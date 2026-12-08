@@ -3,5 +3,5 @@
   text-align: center;
   padding: 50px 50px;
   margin-top: 50px;
-  font-size: 38px;
+  font-size: clamp(1.5rem, 3.4vw, 38px);
 }

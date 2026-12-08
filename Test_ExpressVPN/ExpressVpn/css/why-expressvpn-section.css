@@ -8,9 +8,9 @@
 }
 .why-expressvpn-section h3 {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  line-height: 50px;
+  line-height: 1.2;
   margin-bottom: 30px;
-  font-size: 45px;
+  font-size: clamp(1.625rem, 4vw, 45px);
   font-weight: 700;
   text-align: center;
 }
@@ -42,7 +42,7 @@
 }
 .why-expressvpn-card h4 {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  font-size: 33px;
+  font-size: clamp(1.375rem, 3vw, 33px);
   margin: 15px 0;
 }
 .why-expressvpn-card p {

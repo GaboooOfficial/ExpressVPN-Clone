@@ -34,7 +34,7 @@
 }
 .useful-vpn-card h5{
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  font-size: 30px;
+  font-size: clamp(1.25rem, 2.8vw, 30px);
   margin: 15px 0px;
 }
 .useful-vpn-card p{

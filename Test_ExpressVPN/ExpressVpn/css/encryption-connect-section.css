@@ -8,8 +8,8 @@
 }
 .encryption-connection-section div h3 {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  line-height: 50px;
-  font-size: 45px;
+  line-height: 1.2;
+  font-size: clamp(1.625rem, 4vw, 45px);
   font-weight: 700;
   padding-left: 50px;
   margin-bottom: 30px;

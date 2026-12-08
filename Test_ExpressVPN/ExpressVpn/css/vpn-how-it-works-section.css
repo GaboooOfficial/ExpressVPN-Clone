@@ -12,15 +12,15 @@
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
 }
 .vpn-how-it-works h2{
-  line-height: 50px;
-  font-size: 50px;
+  line-height: 1.2;
+  font-size: clamp(1.75rem, 4.5vw, 50px);
   font-weight: 700;
   text-align: center;
   margin-inline: clamp(20px, 14vw, 180px);
 }
 .vpn-how-it-works h3{
-  font-size: 40px;
-  line-height: 50px;
+  font-size: clamp(1.5rem, 3.6vw, 40px);
+  line-height: 1.2;
   margin-inline: clamp(20px, 14vw, 180px);
   margin-top: 30px;
 }
