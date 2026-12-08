@@ -10,8 +10,7 @@ I built this to deepen my understanding of layout, responsive design, and CSS ar
 
 ## Live demo
 
-<!-- Replace with your Vercel URL -->
-**https://your-deployment.vercel.app**
+**[expressvpn-clone.vercel.app](https://expressvpn-clone.vercel.app/)**
 
 ---
 
