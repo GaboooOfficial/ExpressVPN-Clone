@@ -1,71 +1,61 @@
-.customer-assurance-section{
+/* This section had no flex-wrap, so its two fixed-padding columns forced a
+   ~340px horizontal scroll on every phone. It wraps now. */
+.customer-assurance-section {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 10px;
+  padding: 0 10px;
 }
-.customer-assurance-section div{
+.customer-assurance-section > div {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
-  padding: 40px;
+  flex: 1 1 320px;
+  max-width: 600px;
+  min-width: 0;
+  padding: clamp(20px, 4vw, 40px);
 }
-.customer-assurance-section img{
+.customer-assurance-section img {
   max-width: 100%;
   display: block;
   width: 150px;
   height: 150px;
 }
-.customer-assurance-section h3{
+.customer-assurance-section h3 {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
   line-height: 1.2;
   font-size: clamp(1.625rem, 4vw, 45px);
   font-weight: 700;
   margin-bottom: 30px;
 }
-.customer-assurance-section p{
+.customer-assurance-section p {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
   font-size: 18px;
-  line-height: 25px;
+  line-height: 1.6;
   letter-spacing: 0.5px;
   font-weight: 400;
-  padding-right: 40px;
+  padding-right: clamp(0px, 2.5vw, 40px);
 }
-.customer-assurance-section .contact-support-btn{
+.customer-assurance-section .contact-support-btn,
+.customer-assurance-section .get-expressvpn-btn {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  width: 250px;
+  width: 100%;
+  max-width: 250px;
   margin-top: 30px;
   height: 65px;
-  font-size: 16px;
   border-radius: 40px;
   border: 2px solid #da1a1a;
   color: white;
   font-size: 20px;
   font-weight: 700;
-  padding: 16px 35px;
+  padding: 16px 20px;
   background-color: #da1a1a;
   transition: 0.2s;
+  cursor: pointer;
 }
-.contact-support-btn:hover{
-  background-color: #d4e300;
-  color: black;
-  border: #d4e300;
-}
-.customer-assurance-section .get-expressvpn-btn{
-  font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
-  width: 250px;
-  margin-top: 30px;
-  height: 65px;
-  font-size: 16px;
-  border-radius: 40px;
-  border: 2px solid #da1a1a;
-  color: white;
-  font-size: 20px;
-  font-weight: 700;
-  padding: 16px 35px;
-  background-color: #da1a1a;
-  transition: 0.2s;
-}
-.get-expressvpn-btn:hover{
+.contact-support-btn:hover,
+.get-expressvpn-btn:hover {
   background-color: #d4e300;
   color: black;
   border: #d4e300;

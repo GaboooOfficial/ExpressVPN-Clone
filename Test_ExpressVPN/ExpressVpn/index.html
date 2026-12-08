@@ -33,13 +33,20 @@
   <body>
     <!--Top bar-->
     <header class="topbar">
-      <a href="index.html">
+      <a class="topbar-logo-link" href="index.html">
         <img
           class="topbar-logo"
           src="https://www.expressvpn.com/frtr/assets/images/edsv2/logo/expressvpn-logo-red.svg"
           alt="expressvpn logo"
         />
       </a>
+      <!-- CSS-only mobile menu: the checkbox holds the open/closed state and
+           the sibling selectors below it do the showing and hiding. -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="nav-toggle-label" for="nav-toggle">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </label>
       <ul class="topbar-list">
         <li><a href="/">Why ExpressVPN?</a></li>
         <li><a href="/">Products</a></li>
@@ -63,7 +70,7 @@
         </li>
       </ul>
 
-      <div>
+      <div class="topbar-cta">
         <a href="https://www.expressvpn.com/order" target="_blank"
           ><button type="button" class="topbar-get-started-btn">
             <strong>Get Started</strong>
@@ -258,7 +265,7 @@
       </section>
 
       <section class="servers-globe-section">
-        <h3>Ultra-fast servers around the <br />globe</h3>
+        <h3>Ultra-fast servers around the globe</h3>
         <div class="servers-globe">
           <ul class="servers-globe-flag-list">
             <li>
@@ -413,7 +420,7 @@
       </section>
 
       <section class="about-reviews-section">
-        <h2>What people are saying about <br />ExpressVPN</h2>
+        <h2>What people are saying about ExpressVPN</h2>
         <div class="about-reviews-cards">
           <div class="about-reviews-card">
             <h5>REVIEWS</h5>
@@ -425,20 +432,22 @@
               AppleTV, etc., and absolutely love it.
             </p>
 
-            <div>
-              <p><strong>TopherZ143</strong></p>
+            <div class="review-meta">
+              <div class="review-meta-text">
+                <p><strong>TopherZ143</strong></p>
+                <img
+                  class="star-rating"
+                  src="Images/app-store-rating.png"
+                  alt="app store rating"
+                />
+              </div>
               <img
-                class="star-rating"
-                src="Images/app-store-rating.png"
-                alt="app store rating"
+                class="apple-logo"
+                src="Images/apple-logo.png"
+                alt="apple icon"
               />
             </div>
-            <img
-              class="apple-logo"
-              src="Images/apple-logo.png"
-              alt="apple icon"
-            />
-            <p id="sample-reviews">
+            <p class="review-footnote">
               <em>* A sample of reviews from our most satisfied customers</em>
             </p>
           </div>
@@ -451,16 +460,18 @@
               traveling out of the country!
             </p>
 
-            <div>
-              <p><strong>Dustin grieger</strong></p>
-              <p>@D_Geiger</p>
+            <div class="review-meta">
+              <div class="review-meta-text">
+                <p><strong>Dustin grieger</strong></p>
+                <p>@D_Geiger</p>
+              </div>
+              <img
+                class="twitter-logo"
+                src="Images/twitter-logo.png"
+                alt="twitter icon"
+              />
             </div>
-            <img
-              class="twitter-logo"
-              src="Images/twitter-logo.png"
-              alt="twitter icon"
-            />
-            <p id="sample-reviews">
+            <p class="review-footnote">
               <em>* A sample of reviews from our most satisfied customers</em>
             </p>
           </div>
@@ -472,11 +483,11 @@
               is the best VPN out there.
             </p>
 
-            <div>
-              <img src="Images/business-insider.png" alt="" />
+            <div class="review-meta">
+              <img src="Images/business-insider.png" alt="Business Insider" />
             </div>
 
-            <p id="customer-referrals">
+            <p class="review-footnote">
               <em>* We sometimes pay expert sites for customer referrals</em>
             </p>
           </div>
@@ -702,7 +713,7 @@
             number that identifies you and where you are in the world. A new IP
             address makes it harder to determine your identity and real
             location. With ExpressVPN, you can appear to be in the UK, U.S.,
-            Canada,<br />Australia, or any of
+            Canada, Australia, or any of
             <a href="https://www.expressvpn.com/vpn-server" target="_blank"
               >105 countries</a
             >.

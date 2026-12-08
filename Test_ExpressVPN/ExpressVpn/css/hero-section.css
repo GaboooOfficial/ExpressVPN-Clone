@@ -31,27 +31,29 @@
   text-align: center;
   font-style: normal;
 }
+/* No fixed height here: the 65px button plus its top margin overflowed the
+   old 70px box and crowded the guarantee line underneath. */
 .hero-section div {
   width: 100%;
-  height: 70px;
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-top: 30px;
 }
 .hero-section .hero-section-get-express-btn {
   font-family: "Segoe UI", "Roboto", Helvetica, Arial, sans-serif;
   width: 100%;
   max-width: 245px;
-  margin-top: 30px;
   height: 65px;
   border-radius: 40px;
   border: 2px solid #da1a1a;
   color: white;
   font-size: clamp(1rem, 1.8vw, 20px);
   font-weight: 700;
-  padding: 16px 35px;
+  padding: 16px 20px;
   background-color: #da1a1a;
   transition: 0.2s;
+  cursor: pointer;
 }
 .hero-section .hero-section-get-express-btn:hover {
   background-color: #d4e300;

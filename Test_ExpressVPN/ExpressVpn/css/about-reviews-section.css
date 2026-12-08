@@ -20,108 +20,85 @@
   flex-wrap: wrap;
   gap: 10px;
 }
-.about-reviews-card {
-  background-color: #0f866c;
+
+/* All three cards share a shape. They are flex columns so the attribution
+   row can be pushed to the bottom with margin-top:auto instead of the old
+   fixed negative margins, which assumed the quote was always the same
+   number of lines and collided once the text reflowed. */
+.about-reviews-card,
+.about-reviews-card-socmed,
+.about-reviews-card-tech {
+  display: flex;
+  flex-direction: column;
   border-radius: 24px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  padding: 30px;
+  padding: clamp(20px, 4vw, 30px);
   margin: 15px;
   width: 100%;
+  flex: 1 1 300px;
   max-width: 350px;
   min-height: 440px;
+}
+.about-reviews-card {
+  background-color: #0f866c;
   color: white;
-}
-.about-reviews-card h5 {
-  font-weight: 500;
-  font-size: 14px;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
-.about-reviews-card p {
-  font-size: 22px;
-  margin-top: 10px;
-  margin-bottom: 20px;
-}
-.about-reviews-card div {
-  margin-bottom: -20px;
-}
-
-.about-review-card .star-rating {
-  margin-top: 10px;
-}
-.about-reviews-card .apple-logo {
-  display: block;
-  margin-left: auto;
-  margin-top: -55px;
-}
-.about-reviews-card #sample-reviews {
-  text-align: center;
-  margin-top: 40px;
-  margin-bottom: 10px;
-  font-weight: 500;
-  font-size: 14px;
 }
 .about-reviews-section .about-reviews-card-socmed {
   background-color: #b7d1d0;
-  border-radius: 24px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  padding: 30px;
-  margin: 15px;
-  width: 100%;
-  max-width: 350px;
-  min-height: 440px;
-}
-.about-reviews-card-socmed h5 {
-  font-weight: 500;
-  font-size: 14px;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
-.about-reviews-card-socmed p {
-  font-size: 22px;
-}
-.about-reviews-card-socmed div {
-  margin-top: 80px;
-}
-.about-reviews-card-socmed .twitter-logo {
-  display: block;
-  margin-left: auto;
-  margin-top: -50px;
-}
-.about-reviews-card-socmed #sample-reviews {
-  text-align: center;
-  margin-top: 35px;
-  margin-bottom: 10px;
-  font-weight: 500;
-  font-size: 14px;
 }
 .about-reviews-section .about-reviews-card-tech {
   background-color: #ffe4e4;
-  border-radius: 24px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  padding: 30px;
-  margin: 15px;
-  width: 100%;
-  max-width: 350px;
-  min-height: 440px;
-}
-.about-reviews-card-tech p {
-  font-size: 22px;
 }
 
+.about-reviews-card h5,
+.about-reviews-card-socmed h5,
 .about-reviews-card-tech h5 {
   font-weight: 500;
   font-size: 14px;
   letter-spacing: 2px;
   margin-bottom: 20px;
 }
-.about-reviews-card-tech div {
-  margin-top: 95px;
+.about-reviews-card p,
+.about-reviews-card-socmed p,
+.about-reviews-card-tech p {
+  font-size: clamp(1.125rem, 2vw, 22px);
+  line-height: 1.4;
+  margin-top: 10px;
+  margin-bottom: 20px;
 }
-.about-reviews-card-tech #customer-referrals {
+
+/* Attribution row: name/handle on the left, platform logo on the right,
+   both pinned to the bottom of the card. */
+.review-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-top: auto;
+}
+.review-meta-text p {
+  margin: 0;
+}
+.review-meta .star-rating {
+  margin-top: 10px;
+}
+.review-meta .apple-logo,
+.review-meta .twitter-logo {
+  flex: 0 0 auto;
+}
+.about-reviews-card-tech .review-meta {
+  justify-content: flex-start;
+}
+
+.review-footnote {
   text-align: center;
   margin-top: 30px;
-  margin-bottom: 10px;
+  margin-bottom: 0;
   font-weight: 500;
+  font-size: 14px;
+}
+.about-reviews-card .review-footnote,
+.about-reviews-card-socmed .review-footnote,
+.about-reviews-card-tech .review-footnote {
   font-size: 14px;
 }

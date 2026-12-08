@@ -1,23 +1,39 @@
-.col-img-section{
+.col-img-section {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  gap: clamp(20px, 6vw, 80px);
   padding: 20px;
 }
-.col-img-section .hr{
+.col-img-section > div {
+  flex: 0 1 400px;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+}
+.col-img-section .hr {
   font-weight: 700;
 }
-.col-img-section .col-left{
-  max-width: 100%;
-  margin-left: clamp(0px, 11vw, 160px);
-  display: block;
-}
-.col-img-section .col-right{
+/* Both diagram columns scale with the viewport; the old fixed side margins
+   pushed the left one off the edge of small screens. */
+.col-img-section .col-left,
+.col-img-section .col-right {
   width: 100%;
   max-width: 400px;
   height: auto;
   display: block;
-  margin-right: clamp(0px, 7vw, 100px);
+}
+
+@media (min-width: 901px) {
+  .col-img-section {
+    justify-content: space-between;
+  }
+  .col-img-section > div:first-child {
+    margin-left: clamp(0px, 11vw, 160px);
+  }
+  .col-img-section > div:last-child {
+    margin-right: clamp(0px, 7vw, 100px);
+  }
 }

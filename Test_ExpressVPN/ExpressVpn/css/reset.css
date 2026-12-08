@@ -28,6 +28,17 @@ img, picture, video, canvas, svg {
   max-width: 100%;
 }
 
+/* 6b. Keep the aspect ratio when max-width shrinks an image that carries
+   width/height attributes (the country flags, the review badges). */
+img, video {
+  height: auto;
+}
+
+/* 6c. Stop iOS Safari inflating text in landscape */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
 /* 7. Inherit fonts for form controls */
 input, button, textarea, select {
   font: inherit;
